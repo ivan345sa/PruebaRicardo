@@ -1,0 +1,14 @@
+C:\CursoPrograEstructurada\MiEmpresa1\bin\Debug\net9.0\MiEmpresa1.exe
+C:\CursoPrograEstructurada\MiEmpresa1\bin\Debug\net9.0\MiEmpresa1.deps.json
+C:\CursoPrograEstructurada\MiEmpresa1\bin\Debug\net9.0\MiEmpresa1.runtimeconfig.json
+C:\CursoPrograEstructurada\MiEmpresa1\bin\Debug\net9.0\MiEmpresa1.dll
+C:\CursoPrograEstructurada\MiEmpresa1\bin\Debug\net9.0\MiEmpresa1.pdb
+C:\CursoPrograEstructurada\MiEmpresa1\obj\Debug\net9.0\MiEmpresa1.GeneratedMSBuildEditorConfig.editorconfig
+C:\CursoPrograEstructurada\MiEmpresa1\obj\Debug\net9.0\MiEmpresa1.AssemblyInfoInputs.cache
+C:\CursoPrograEstructurada\MiEmpresa1\obj\Debug\net9.0\MiEmpresa1.AssemblyInfo.cs
+C:\CursoPrograEstructurada\MiEmpresa1\obj\Debug\net9.0\MiEmpresa1.csproj.CoreCompileInputs.cache
+C:\CursoPrograEstructurada\MiEmpresa1\obj\Debug\net9.0\MiEmpresa1.dll
+C:\CursoPrograEstructurada\MiEmpresa1\obj\Debug\net9.0\refint\MiEmpresa1.dll
+C:\CursoPrograEstructurada\MiEmpresa1\obj\Debug\net9.0\MiEmpresa1.pdb
+C:\CursoPrograEstructurada\MiEmpresa1\obj\Debug\net9.0\MiEmpresa1.genruntimeconfig.cache
+C:\CursoPrograEstructurada\MiEmpresa1\obj\Debug\net9.0\ref\MiEmpresa1.dll
