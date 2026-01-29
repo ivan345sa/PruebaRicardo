@@ -3,10 +3,7 @@ using MiEmpresa1;
 
 
 //Prueba de los comandos de git
-//Agregando nuevos comentarios para otrra version del repo
-//Mas lineas de prueba
-//otra pueba
-//dasdasdasdasd
+
 
 List<Empleado> empleados = new List<Empleado>();
 List<Direccion> direcciones = new List<Direccion>();
