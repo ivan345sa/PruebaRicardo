@@ -1,15 +1,10 @@
 ﻿// See https://aka.ms/new-console-template for more information
 using MiEmpresa1;
-// Direccion direcionEmpleado = new Direccion();
-// Empleado empleadoContratar = new Empleado();
-// List<Empleado> empleados = new List<Empleado>();
-
-// List<Direccion> direcciones = new List<Direccion>();
 
 
-
-
-
+//Prueba de los comandos de git
+//Agregando nuevos comentarios para otrra version del repo
+//Mas lineas de prueba
 
 
 List<Empleado> empleados = new List<Empleado>();
